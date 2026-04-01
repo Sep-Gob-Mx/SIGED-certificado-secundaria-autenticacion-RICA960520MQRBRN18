@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-RICA960520MQRBRN18
+RICA960520MQRBRN18
